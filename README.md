@@ -53,7 +53,7 @@ Turned sideways:
 
 ## How to drive
 
-**Android.** Drag the lever on the right: up for power, down to brake. The red hand is the emergency stop, next to the horn. The camera at the top changes the view, and every button on the dash works. Drag anywhere else to look around.
+**Android.** Drag the lever on the right: up for power, down to brake. The red hand is the emergency stop, next to the horn. The camera at the top changes the view, and the named buttons on the dash can be tapped. Drag anywhere else to look around.
 
 **Mac.** Use the mouse on the controls in the cab, or the keys:
 
