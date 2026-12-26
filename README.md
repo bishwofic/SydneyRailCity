@@ -20,6 +20,8 @@ There is no iPhone or Windows download yet. On an Intel Mac or a Windows PC, pla
 
 **Installing on Android.** Open the APK on your phone and allow your browser or file app to install it when Android asks. If you have 0.1.0, delete it first: from 0.2.0 the app has a new package name, `com.beesh.sydrail`, so Android treats it as a different app.
 
+**Updating on Android.** In the game, open Settings and tap **Check for updates**. It looks here on GitHub, downloads the new version and starts the install. Android asks you to confirm, and the first time it also asks you to allow updates from the game.
+
 ## Pictures
 
 | | |
@@ -50,6 +52,7 @@ Turned sideways:
 - Announcements read by your device's own voice
 - Graphics from Low to Ultra, or Automatic
 - Phones play upright or sideways, and turn with you
+- Updates from inside the game on Android
 
 ## How to drive
 
