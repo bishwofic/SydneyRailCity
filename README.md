@@ -31,7 +31,7 @@ There is no iPhone or Windows download yet. On an Intel Mac or a Windows PC, pla
 
 On a phone:
 
-![The home screen, switching tracks at night with the headlight on, and the outside view at sunset, on a phone](docs/phone.jpg)
+![The home screen, leaning the lever to change tracks, and the outside view, on a phone](docs/phone.jpg)
 
 ![Choosing a free ride, and settings, on a phone](docs/phone-modes.jpg)
 
@@ -46,7 +46,7 @@ Turned sideways:
 - **Challenges:** seven of them, with medals
 - Three trains that look and brake differently: Waratah, Millennium and Tangara
 - **Eight tracks and seventeen crossovers:** on a free ride, set the points and go where you like, at any speed, even past a red
-- **Dodge and rescue:** on a free ride, trains come at you on your own track, and people, dogs, cats, foxes, ibises and kangaroos stray onto it. Press Left or Right to switch tracks before you reach them
+- **Dodge and rescue:** on a free ride, trains come at you on your own track, and people, dogs, cats, foxes, ibises and kangaroos stray onto it. Lean the lever to switch tracks before you reach them
 - Clear, cloudy, rain, storm and fog, with headlights that light up the murk
 - Morning, afternoon, sunset, dusk and night
 - A working cab: click or tap the buttons and switches, drag the lever
@@ -59,9 +59,9 @@ Turned sideways:
 
 ## How to drive
 
-**Android.** Drag the lever on the right: up for power, down to brake. The red hand is the emergency stop, next to the horn. The camera at the top changes the view, and the named buttons on the dash can be tapped. Drag the ball of the round pad to look around, and tap it to look ahead again. On a free ride, buttons appear when there are points ahead: tap one to change track.
+**Android.** Drag the lever on the right: up for power, down to brake. The red hand is the emergency stop, next to the horn. The camera at the top changes the view, and the named buttons on the dash can be tapped. Drag the ball of the round pad to look around, and tap it to look ahead again. On a free ride, lean the same lever left or right to change tracks, and lean it back to stay. Small arrows above it show which sides have a track: orange is set, red has a train on it.
 
-**Mac.** Use the mouse on the controls in the cab, or the keys:
+**Mac.** Use the mouse on the controls in the cab, or the keys. The lever leans there too: drag it to the side to change tracks.
 
 | Key | What it does |
 |---|---|
