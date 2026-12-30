@@ -13,8 +13,8 @@ Or leave the train at the station and take a car. Drive wherever you like around
 
 | | File | Needs |
 |---|---|---|
-| **Mac** | [SydneyRailCity-v1.0.0.dmg](https://github.com/bishwofic/SydneyRailCity/releases/download/v1.0.0/SydneyRailCity-v1.0.0.dmg) (618 MB) | Apple silicon (M1 or newer), macOS 14 or newer |
-| **Android** | [SydneyRailCity-v1.0.0.apk](https://github.com/bishwofic/SydneyRailCity/releases/download/v1.0.0/SydneyRailCity-v1.0.0.apk) (378 MB) | 64-bit phone or tablet, Android 8 or newer, Vulkan graphics |
+| **Mac** | [SydneyRailCity-v1.0.0.dmg](https://github.com/bishwofic/SydneyRailCity/releases/download/v1.0.0/SydneyRailCity-v1.0.0.dmg) (620 MB) | Apple silicon (M1 or newer), macOS 14 or newer |
+| **Android** | [SydneyRailCity-v1.0.0.apk](https://github.com/bishwofic/SydneyRailCity/releases/download/v1.0.0/SydneyRailCity-v1.0.0.apk) (382 MB) | 64-bit phone or tablet, Android 8 or newer, Vulkan graphics |
 
 There is no iPhone or Windows download yet. On an Intel Mac or a Windows PC, play the [web version](https://bishwo.info.np/sydney/).
 
@@ -28,6 +28,7 @@ There is no iPhone or Windows download yet. On an Intel Mac or a Windows PC, pla
 
 | | |
 |---|---|
+| ![Choosing a train](docs/choose-train.jpg) Choose a train | ![Choosing a car](docs/choose-car.jpg) Or a car |
 | ![Driving a car on Elizabeth Street](docs/car-seat.jpg) Elizabeth Street | ![A red car on the Harbour Bridge at sunset](docs/car-bridge.jpg) The Harbour Bridge |
 | ![A ute on George Street in the rain](docs/car-rain.jpg) George Street in the rain | ![A Tangara on the T3 at sunset](docs/t3-sunset.jpg) T3 at sunset |
 | ![The cab on the T2 near Homebush](docs/t2-cab.jpg) T2 near Homebush | ![A Waratah at Newtown](docs/t2-newtown.jpg) Newtown |
@@ -36,9 +37,9 @@ There is no iPhone or Windows download yet. On an Intel Mac or a Windows PC, pla
 
 On a phone:
 
-![The home screen, leaning the lever to change tracks, and the outside view, on a phone](docs/phone.jpg)
+![The home screen, the cab at Central, and driving a car, on a phone](docs/phone.jpg)
 
-![Choosing a T2 trip, and driving a car, on a phone](docs/phone-modes.jpg)
+![Choosing a line, a car, and where to go, on a phone](docs/phone-modes.jpg)
 
 Turned sideways:
 
@@ -47,8 +48,8 @@ Turned sideways:
 ## What is in it
 
 - **Three lines:** the City Circle, T2 from Central to Leppington (30 stations) and T3 through Regents Park (29 stations), in both directions
-- **Take a car:** ten to choose from, from a small hatch to a bus, with traffic, lights and people on the streets
-- **Free ride:** choose where you start and finish, one of three trains, the weather and the time of day
+- **Drive a car:** ten to choose from, from a small hatch to a bus, with traffic, lights and people on the streets, and a map that shows the way
+- **Drive a train:** choose one of three trains, where you start and finish, the weather and the time of day
 - **Career:** 15 shifts that open up as you earn stars
 - **Challenges:** seven of them, with medals
 - Three trains that look and brake differently: Waratah, Millennium and Tangara
@@ -86,13 +87,14 @@ Turned sideways:
 | G | Graphics: automatic, low, medium, high, ultra |
 | Esc | Menu |
 
-**In a car.** On a phone, turn the wheel on the left and use the two pedals on the right. The gears change by themselves. On a Mac:
+**In a car.** On a phone, turn the wheel on the left and use the two pedals on the right. Tap the round map to open it. The gears change by themselves. On a Mac:
 
 | Key | What it does |
 |---|---|
 | W A S D or arrows | Drive and steer |
 | Space | Handbrake |
 | C | Change the view |
+| Tab | Map. Press a place to go there |
 | Q / E, Z | Indicators, hazard lights |
 | L, H | Lights, horn |
 | M, then , and . | Change gears yourself |
@@ -107,7 +109,7 @@ The cars and the T2 and T3 lines are new, and haven't been tried on a real Andro
 
 Track, streets and buildings: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
-Lettering: [Inter](https://github.com/rsms/inter) and [Geist Pixel](https://github.com/vercel/geist-font), which the bold pixel letters are made from. SIL Open Font License.
+Lettering: [Inter](https://github.com/rsms/inter) (SIL Open Font License), [Roboto Condensed](https://github.com/googlefonts/roboto) (Apache License 2.0), and [Geist Pixel](https://github.com/vercel/geist-font) (SIL Open Font License) for the lit signs on the trains.
 
 Sydney Rail City uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
 
